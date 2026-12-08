@@ -75,9 +75,15 @@ mod tests {
 
     #[test]
     fn quotes_delimiters_quotes_and_newlines() {
-        let encoded = encode_row(["comma,value", "\"quote\"", "line\nbreak"], CellPolicy::Preserve)
-            .unwrap();
-        assert_eq!(encoded, b"\"comma,value\",\"\"\"quote\"\"\",\"line\nbreak\"\r\n");
+        let encoded = encode_row(
+            ["comma,value", "\"quote\"", "line\nbreak"],
+            CellPolicy::Preserve,
+        )
+        .unwrap();
+        assert_eq!(
+            encoded,
+            b"\"comma,value\",\"\"\"quote\"\"\",\"line\nbreak\"\r\n"
+        );
     }
 
     #[test]
