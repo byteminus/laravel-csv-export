@@ -1,0 +1,13 @@
+[package]
+name = "laravel-csv-export"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Lazy CSV record encoding for Laravel Rust and Axum responses"
+repository = "https://github.com/byteminus/laravel-csv-export"
+readme = "README.md"
+categories = ["web-programming::http-server"]
+keywords = ["laravel", "axum", "csv", "export"]
+
+[dependencies]
+csv = "1.4"
